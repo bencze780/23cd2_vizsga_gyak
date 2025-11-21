@@ -6,6 +6,6 @@ Feladat:
     - A kész és működő keretrendszer feltőltése
 Telepítéshez használjátok a Vite rendszert!
 A frontend mappában nem lehet új alkönyvtár!
-Határidő: 2025.11.17. 24:00
+Határidő: 2025.11.24. 24:00
 
 Az MI használata tilos! A React hivatalos oldala használható, vagy a Vite: https://vite.dev/guide/
